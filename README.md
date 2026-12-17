@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/asmil-yul/makefun-grandma-job/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 [![reward](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/asmil-yul/makefun-grandma-job/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 
-Cloud engineering for grandma: renting invisible filing cabinets in the sky, paged at 3 a.m. when a drawer sticks. One sentence, at most 25 words, checked before writing.
+A modern job for grandma, zero jargon: invisible pantry shelves where companies keep their files, collapsing at 3 a.m. One sentence, at most 25 words, checked before writing.
 
 ## Run it
 

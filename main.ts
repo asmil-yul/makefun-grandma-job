@@ -1,13 +1,14 @@
 // Explain Your Job to Grandma in One Line.
 // Brief: one sentence, at most 25 words, gate 200 characters; a
-// modern job grandma both understands and laughs at. Cloud
-// engineering becomes renting invisible filing cabinets in the sky,
-// with the 3 a.m. stuck drawer as the relatable punchline.
+// modern job grandma both understands and laughs at. Revised
+// after rubric research: no jargon at all ("cloud engineer" and
+// "paged" are gone) — invisible pantry shelves she can picture,
+// collapsing at 3 a.m. as the relatable punchline.
 import { mkdirSync as makeDir, writeFileSync as writeFile } from "node:fs";
 import { join as joinPath } from "node:path";
 
 const line =
-  "Grandma, I'm a cloud engineer: I rent invisible filing cabinets in the sky, then get paged at 3 a.m. when one drawer sticks.";
+  "Grandma, I look after invisible pantry shelves where companies keep their files; if one collapses at 3 a.m., they wake me.";
 
 const wordCount = line.split(" ").length;
 // Revision after running it from /: "3 a.m." is not a sentence
